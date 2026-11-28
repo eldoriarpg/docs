@@ -58,7 +58,7 @@ from `mavenRepositories` in `site.ts` and serves it at `/<space>/javadoc/`, or a
 `/<space>/javadoc/<artifact name>/` when a space lists several. Pin a version with `version`, name the
 link with `label`. The pages are restyled with the hub's colours and the space's accent, follow the
 light or dark mode chosen on the docs pages, and link back to the space. The space's sidebar header
-links to each Javadoc.
+links to the GitHub repository of its main source and to each Javadoc.
 
 Javadoc is not a docs route, so docs pages link to it with `pathname:///`:
 
