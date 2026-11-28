@@ -89,6 +89,9 @@ redirects: {
 Each old path answers with and without a trailing slash. The build fails when a target route does not
 exist, so a moved page cannot leave a redirect pointing nowhere.
 
+A whole old host is redirected by a `server` block of its own in `nginx.conf`: `bloodnight.docs.eldoria.de`
+answers with redirects into the `blood-night` space, its resource pack and self-hosting files on GitHub.
+
 ## Set up a project repository
 
 Its `docs/` folder needs an `index.md`, which becomes the space's front page. The sidebar follows the
