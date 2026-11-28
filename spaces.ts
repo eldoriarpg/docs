@@ -31,7 +31,9 @@ export default [
     description: 'Some nights turn red. Special mobs come out, and you decide how they behave.',
     group: 'plugins',
     accent: {light: '#c8243a', dark: '#ff6b77'},
-    href: 'https://bloodnight.docs.eldoria.de',
+    logo: {src: 'img/blood-night.svg', alt: 'Blood Night'},
+    sources: [{repo: 'eldoriarpg/blood-night', ref: 'feature/docs-on-docs-hub'}],
+    javadoc: [{artifact: 'de.eldoria.bloodnight:api'}],
   },
   {
     id: 'big-doors-opener',

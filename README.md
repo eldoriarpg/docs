@@ -44,6 +44,8 @@ Add an entry to `spaces.ts`:
 `ref` defaults to `main` and `path` to `docs`. A space can combine several repositories: every source
 but one gets a `mount` folder name and a `label`, and appears as its own sidebar category after the
 root source's pages. Documentation hosted elsewhere gets an `href` instead of `sources`.
+A built space can set `logo: {src: 'img/….svg', alt: '…'}` (a file in `static/`); it takes the place of the
+site's logo in the navbar and on the preview cards of the space's pages.
 
 ## Javadoc
 
@@ -69,7 +71,7 @@ Javadoc is not a docs route, so docs pages link to it with `pathname:///`:
 ## Link previews
 
 Every docs page gets a preview card, rendered during the build to `og/<page address>.png`: the page
-title and description, the space's name and accent, and the site's logo. Discord and other chat apps
+title and description, the space's name and accent, and its logo or the site's. Discord and other chat apps
 show it as a large image when a link is posted, with the space's colour as the embed colour. The
 landing page and pages without a space use a card of the site itself. A page can use its own image
 with `image:` in its front matter.
