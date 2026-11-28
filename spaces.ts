@@ -32,7 +32,7 @@ export default [
     group: 'plugins',
     accent: {light: '#c8243a', dark: '#ff6b77'},
     logo: {src: 'img/blood-night.svg', alt: 'Blood Night'},
-    sources: [{repo: 'eldoriarpg/blood-night', ref: 'feature/docs-on-docs-hub'}],
+    sources: [{repo: 'eldoriarpg/blood-night'}],
     javadoc: [{artifact: 'de.eldoria.bloodnight:api'}],
   },
   {
